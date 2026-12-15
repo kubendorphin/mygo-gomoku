@@ -1,0 +1,7 @@
+/build/
+/bin/
+/dist/
+/.mygo/
+gomoku_windows_*.syso
+/.tmp/*
+*.exe
